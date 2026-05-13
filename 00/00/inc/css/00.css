@@ -1,0 +1,255 @@
+﻿/* jQuery v3.2 이상 에서만 조작 가능 */
+/* https://wit.nts-corp.com/2017/06/27/4731 */
+/* https://inpa.tistory.com/entry/CSS-📚-CSS용-변수-variable-정리 */
+/* $(':root').css({ '--main-bg-color': 'yellow' }); */
+/* const root = document.documentElement; root.style.setProperty('--main-bg-color', 'yellow'); */
+/* h1 { var(--main-bg-color); } */
+:root {
+	--main-bg-color: brown;
+}
+
+#wrap {
+	/* background: none !important; */
+	/* outline: 1px solid red; */
+}
+
+/* 가이드 */
+.tt {
+	/* background: url(../images/00/tt.png) 0 0 no-repeat; */
+}
+
+.setContent {}
+
+.setContent li {}
+
+.setContent li:nth-child(2) {}
+
+
+/* contents:nth-child(1) -------------------------------------------------------------*/
+.contents:nth-child(1) {
+	background: url('../images/00/bg_temp.png') center bottom no-repeat;
+}
+
+.contents:nth-child(2) {
+	background: url('../images/00/bg_temp.png') center bottom no-repeat;
+}
+
+/* contents:nth-child(2) -------------------------------------------------------------*/
+
+/* contents:nth-child(3) -------------------------------------------------------------*/
+
+/*------------------------------------------------------------------------------------*/
+
+
+
+/* [ COMMON ] -------------------------------------------------------------*/
+
+.input-box {
+	background-color: #eee;
+	position: absolute;
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	border-radius: 15px;
+	font-family: 'NotoSan_kr';
+	font-weight: 700;
+	font-size: 26px;
+}
+
+.input-box label {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 0 5px;
+	font-family: 'NotoSan_kr';
+	font-size: inherit;
+	color: #999;
+}
+
+.input-box.hide-placeholder label {
+	display: none;
+}
+
+input[type=text] {
+	background-color: #0000;
+	width: 100%;
+	height: 100%;
+	position: relative;
+	border: none;
+	outline: none;
+	margin: 0;
+	padding: 0 5px;
+	opacity: 1;
+	font-family: 'NotoSan_kr';
+	font-size: inherit;
+	text-align: center;
+	color: #000;
+}
+
+input[type=text]::-ms-clear {
+	display: none
+}
+
+
+.textarea-box {
+	background-color: #eee;
+	position: absolute;
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	border-radius: 15px;
+	font-family: 'NotoSan_kr';
+	font-weight: 700;
+	font-size: 26px;
+}
+
+.textarea-box label {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 0 5px;
+	font-family: 'NotoSan_kr';
+	font-size: inherit;
+	color: #999;
+}
+
+.textarea-box.hide-placeholder label {
+	display: none;
+}
+
+textarea {
+	background-color: #0000;
+	width: 100%;
+	height: 100%;
+	position: relative;
+	border: none;
+	outline: none;
+	margin: 0;
+	padding: 0 5px;
+	overflow-y: auto;
+	opacity: 1;
+	font-family: 'NotoSan_kr';
+	font-size: inherit;
+	/* text-align: center; */
+	color: #000;
+}
+
+.textarea-box textarea {
+	overflow-y: hidden;
+}
+
+
+/* 너비 계산용 복제 */
+
+.copyInputWrap {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	pointer-events: none;
+}
+
+.copy-input {
+	position: absolute;
+	top: 800px;
+	left: -100px;
+	display: inline-block;
+	pointer-events: none;
+	visibility: hidden;
+	white-space: pre-wrap;
+}
+
+
+
+/* [ PAGE ] -------------------------------------------------------------*/
+
+.input-title {
+	width: 550px;
+	height: 60px;
+	position: absolute;
+	top: 125px;
+	left: 365px;
+}
+
+.input-title label {
+	font-size: 26px;
+}
+
+
+
+.input-lyric {
+	font-size: 17px
+}
+
+.input-lyric input {
+	text-align: left
+}
+
+.input-lyric-0 {
+	width: 276px;
+	height: 60px;
+	position: absolute;
+	top: 480px;
+	left: 98px
+}
+
+
+
+
+.textarea-box {
+	width: 400px;
+	height: 200px;
+	position: absolute;
+	top: 200px;
+	left: 500px;
+}
+
+.textarea-box label {
+	font-size: 26px;
+}
+
+/* .textarea-box textarea {
+	line-height: 100px;
+} */
+
+
+
+
+
+
+/* custom */
+
+.input-title {
+	width: 100px;
+}
+
+.copy-input {
+	visibility: visible;
+	left: 0px;
+}
+
+.copy-input:nth-child(2) {
+	top: 850px;
+}
+
+.textarea-box {
+	width: 100px;
+	height: calc(30px * 3);
+}
+
+.textarea-box2 {
+	width: 400px;
+	height: calc(30px * 6);
+	left: 1000px;
+}
